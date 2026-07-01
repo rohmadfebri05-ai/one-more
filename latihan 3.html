@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menyisipkan Asset Web dan Embed Script</title>
+  </head>
+
+  <body>
+    <table border="2" width="50%" bgcolor="yellow">
+    <tr bgcolor="pink">
+        <th>NO</th>
+        <th>NAMA</th>
+        <th>NIM</th>
+    </tr>
+    <tr>
+        <td>1.</td>
+        <td>Rohmad Febri Hapsara</td>
+        <td>25.12.3531</td>
+    </tr>
+  </table>
+    <h2>Latihan Menampilkan Image</h2>
+    <h3>1. Contoh menampilkan image yang diambil dari local server</h3>
+    <p>
+      <img src="logo.png" alt="logo HTML" width="10%" height="10%" /> <br />
+    </p>
+    <h3>2. Contoh menampilkan Image yang tersimpan pada folder yang berbeda</h3>
+    <p>
+      <img src="cat.png" alt="cat picture" width="15%" height="15%" />
+      <br />
+    </p>
+    <h3>3. Contoh menampilkan image yang diambil dari web lain</h3>
+    <p>
+      <img
+        src="logo amikom.png"
+        alt="logo Amikom"
+        border="1"
+        width="200"
+        height="200"
+      />
+      <br />
+    </p>
+    <h3>4. Membuat gambar menjadi link :</h3>
+    <p>
+      Klik gambar ini
+      <a href="https://www.w3schools.com/html/html_images.asp" target="_blank">
+        <img src="logo.png" alt="logo" style="width: 42px; height: 42px" />
+      </a>
+    </p>
+    <hr/>
+    <h2>Latihan Menampilkan Video, Audio, dan Embedded Script</h2>
+    <h3>1. Contoh Menampilkan Video</h3>
+    <p>
+      Ini adalah video yang disimpan dalam local server<br />
+      <video width="10%" height="10%" controls="controls">
+        <source src="amikom.mp4" type="video/mp4" />
+        <source src="asset/video/amikom.ogg" type="video/ogg" />
+        Your browser does not support the video tag.
+      </video>
+    </p>
+    <p>
+        Ini adalah video yang diambil dari embedded script Youtube<br/>
+        <iframe src="https://youtube.com/embed/R6NqHIZuVgA" width="560" height="315"  title="YouTube video player" frameborder="0" allow="accelerometer; 
+        autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </p>
+    <h3>2. Contoh Menampilkan Audio</h3>
+    <p>
+      Ini adalah audio disimpan dalam local server<br />
+      <audio controls="controls">
+        <source src="indonesiaraya.mp3" type="audio/mp3" />
+      </audio>
+    </p>
+    <h3>3. Contoh Menampilkan Embedded Script dari Media Sosial</h3>
+    <p>
+        Ini adalah hasil embed postingan dari media sosial<br />
+        <iframe src="https://www.instagram.com/p/DW2iB86E3hM/embed" width="400" height="480" frameborder="0" scrolling="no" allowtransparency="true"></iframe>
+    </p>
+  </body>
+</html>
